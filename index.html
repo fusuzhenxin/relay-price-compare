@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 中转站比价网 - 倍率、起充、实际扣费对比</title>
+<meta name="description" content="AI API 中转站价格对比，含公开倍率、最低充值、缓存折扣与真实成本算法。">
+<meta name="theme-color" content="#0f1512">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='#4a9eff'/><text y='68' x='50' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>转</text></svg>">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0f1512;--card:#161e1a;--card2:#1c2621;--line:#26332c;
+  --text:#e8efeb;--text2:#94a69d;--green:#4a9eff;--green-d:#0e7a53;
+  --amber:#f0b429;--red:#e5534b;
+}
+body{
+  background:var(--bg);color:var(--text);
+  font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+
+/* 顶部导航 */
+.nav{
+  position:sticky;top:0;z-index:50;background:rgba(15,21,18,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-in{
+  max-width:1180px;margin:0 auto;padding:0 18px;height:60px;
+  display:flex;align-items:center;gap:22px;
+}
+.logo{font-size:17px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.logo em{color:var(--green);font-style:normal}
+.nav-links{display:flex;gap:18px;margin-left:auto;font-size:14px;color:var(--text2)}
+.nav-links a:hover{color:var(--green)}
+.nav-cta{
+  padding:7px 16px;border-radius:8px;background:var(--green-d);color:#fff;
+  font-size:13.5px;font-weight:700;white-space:nowrap;
+}
+.nav-cta:hover{background:#0b5c3f}
+
+/* 头图 */
+.hero{padding:46px 0 34px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:32px;line-height:1.3;font-weight:800;letter-spacing:-.5px}
+.hero h1 em{color:var(--green);font-style:normal}
+.hero p{color:var(--text2);margin-top:12px;font-size:15.5px;max-width:720px}
+.stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
+.stat b{display:block;font-size:26px;font-weight:800;color:var(--green);line-height:1.2}
+.stat span{font-size:12.5px;color:var(--text2)}
+
+/* 卡片网格 */
+.section{padding:34px 0}
+.sec-title{
+  font-size:19px;font-weight:800;margin-bottom:6px;
+  display:flex;align-items:center;gap:9px;
+}
+.sec-title:before{
+  content:"";width:3px;height:17px;background:var(--green);border-radius:2px;
+}
+.sec-sub{color:var(--text2);font-size:13.5px;margin-bottom:20px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(288px,1fr));gap:14px}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:16px 16px 14px;display:flex;flex-direction:column;gap:11px;
+  transition:border-color .16s,transform .16s;position:relative;
+}
+.card:hover{border-color:var(--green-d);transform:translateY(-2px)}
+.card-top{display:flex;align-items:flex-start;gap:10px}
+.avatar{
+  width:38px;height:38px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,#1e3329,#2a4a3b);
+  display:flex;align-items:center;justify-content:center;
+  font-size:15px;font-weight:800;color:var(--green);
+}
+.card-name{font-size:15px;font-weight:700;line-height:1.35;word-break:break-all}
+.card-dom{font-size:11.5px;color:var(--text2);margin-top:2px;word-break:break-all}
+
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{
+  font-size:11px;padding:2px 8px;border-radius:5px;
+  background:var(--card2);color:var(--text2);border:1px solid var(--line);
+}
+.tag.m{background:rgba(46,204,143,.1);color:var(--green);border-color:rgba(46,204,143,.25)}
+
+.metrics{display:flex;gap:14px;padding-top:10px;border-top:1px solid var(--line)}
+.metric{flex:1}
+.metric b{display:block;font-size:16px;font-weight:800;line-height:1.2}
+.metric span{font-size:11px;color:var(--text2)}
+.metric.rate b{color:var(--amber)}
+.metric.up b{color:var(--green)}
+
+.go{
+  display:block;text-align:center;padding:9px;border-radius:8px;
+  background:var(--green-d);color:#fff;font-size:13.5px;font-weight:700;
+  margin-top:2px;
+}
+.go:hover{background:#0b5c3f}
+.go:after{content:" →";font-weight:400}
+
+/* 表格 */
+.tbl{width:100%;border-collapse:collapse;font-size:13.5px}
+.tbl th{
+  text-align:left;padding:10px 12px;font-size:12px;font-weight:700;
+  color:var(--text2);border-bottom:1px solid var(--line);white-space:nowrap;
+  background:var(--card2);position:sticky;top:60px;
+}
+.tbl td{padding:11px 12px;border-bottom:1px solid var(--line)}
+.tbl tr:hover td{background:var(--card)}
+.tbl .nm{font-weight:700}
+.tbl .dm{color:var(--text2);font-size:12px}
+
+/* 页脚 */
+.foot{
+  border-top:1px solid var(--line);padding:30px 0 44px;margin-top:20px;
+  color:var(--text2);font-size:13px;line-height:2;
+}
+.foot a{color:var(--green)}
+.foot-row{display:flex;gap:26px;flex-wrap:wrap;margin-bottom:12px}
+
+@media(max-width:640px){
+  .hero h1{font-size:24px}
+  .hero{padding:30px 0 24px}
+  .stats{gap:22px}
+  .stat b{font-size:21px}
+  .nav-links{display:none}
+  .grid{grid-template-columns:1fr}
+  .tbl th{position:static}
+}
+</style>
+<link rel="canonical" href="https://fusuzhenxin.github.io/relay-price-compare/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-price-compare/">
+</head>
+<body><script src="/relay-price-compare/pages-runtime.js"></script>
+<div class="nav"><div class="nav-in">
+<div class="logo">AI<em>中转站比价网</em></div>
+<div class="nav-links"><a href="index.html">首页</a><a href="price.html">倍率排行</a><a href="calc.html">算账</a></div>
+<a class="nav-cta" href="https://www.veridrop.cn" target="_blank" rel="noopener">维渡 AI 总榜 →</a>
+</div></div>
+<div class="hero"><div class="wrap"><h1>AI <em>中转站比价</em><br>倍率、起充、实际扣费一起看</h1><p>标价倍率只是表面。真正决定你花多少钱的是：缓存有没有生效、输入输出分开算不算、有没有阶梯价。这里把 790 家中转站的公开价格整理在一起，点进去能看到完整价目表。</p><div class="stats"><div class="stat"><b>23</b><span>有公开倍率</span></div><div class="stat"><b>790</b><span>收录站点</span></div><div class="stat"><b>0.05x</b><span>最低倍率</span></div><div class="stat"><b>每日</b><span>价格跟踪</span></div></div></div></div><div class="section"><div class="wrap"><div class="sec-title">倍率从低到高</div><div class="sec-sub">只统计公开了倍率的站点。注意：倍率低不等于实际便宜，一定要看下面的「怎么算真实成本」。</div><div class="grid"><div class="card"><div class="card-top"><div class="avatar">A</div><div><div class="card-name">api-top.com</div><div class="card-dom">api.top.com</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.01x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/1382-api-top-com" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">A</div><div><div class="card-name">api.huahuaapi.com</div><div class="card-dom">api.huahuaapi.com</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.02x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/1372-api-huahuaapi-com" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">A</div><div><div class="card-name">ai.yumeapi.cn</div><div class="card-dom">ai.yumeapi.cn</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.03x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/4236-ai-yumeapi-cn" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">S</div><div><div class="card-name">smz6.com</div><div class="card-dom">smz6.com</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.05x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/1569-smz6-com" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">C</div><div><div class="card-name">code.oai1.online</div><div class="card-dom">code.oai1.online</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.06x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/761-code-oai1-online" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">F</div><div><div class="card-name">fanrenapi.com</div><div class="card-dom">fanrenapi.com</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.08x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/3017-fanrenapi-com" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">A</div><div><div class="card-name">api.zq4i.com</div><div class="card-dom">api.zq4i.com</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.09x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div><div class="metric"><b>¥1</b><span>起充</span></div></div><a class="go" href="https://www.veridrop.cn/site/2782-api-zq4i-com" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">N</div><div><div class="card-name">new.jackloong.com</div><div class="card-dom">new.jackloong.com</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.1x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div><div class="metric"><b>¥1</b><span>起充</span></div></div><a class="go" href="https://www.veridrop.cn/site/4468-new-jackloong-com" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">Z</div><div><div class="card-name">zhangsan.yun</div><div class="card-dom">zhangsan.yun</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.12x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/4534-zhangsan-yun" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">?</div><div><div class="card-name">987xyz.com</div><div class="card-dom">987xyz.com</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.13x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/4353-987xyz-com" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">S</div><div><div class="card-name">StruggleCloud</div><div class="card-dom">struggle.cloud</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.2x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/1442-struggle-cloud" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">A</div><div><div class="card-name">api.webmart.tech</div><div class="card-dom">api.webmart.tech</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.2x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/1584-api-webmart-tech" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">A</div><div><div class="card-name">api.xcdw.us</div><div class="card-dom">api.xcdw.us</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.22x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/642-api-xcdw-us" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">B</div><div><div class="card-name">buliangrenai.com</div><div class="card-dom">buliangrenai.com</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.22x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/703-buliangrenai-com" target="_blank" rel="noopener">看价格明细</a></div>
+<div class="card"><div class="card-top"><div class="avatar">L</div><div><div class="card-name">LongShan 龙殇</div><div class="card-dom">longshang.pro</div></div></div><div class="tags"><span class="tag m">Claude</span><span class="tag m">GPT</span><span class="tag m">Gemini</span><span class="tag m">Grok</span><span class="tag m">DeepSeek</span></div><div class="metrics"><div class="metric rate"><b>0.25x</b><span>最低倍率</span></div><div class="metric up"><b>1e+02%</b><span>可用率</span></div></div><a class="go" href="https://www.veridrop.cn/site/1536-longshang-pro" target="_blank" rel="noopener">看价格明细</a></div></div></div></div><div class="section"><div class="wrap"><div class="sec-title">怎么算你的真实成本</div><div class="sec-sub">标价 × 实际倍率 × 缓存折扣，三个数一起算</div><div class="grid"><div class="card"><div class="card-name">举个例子</div><div style="color:var(--text2);font-size:13.5px;line-height:1.8">假设官方 Claude Sonnet 是 $3/百万输入 token。<br><br>A 站标 0.1x，但缓存没生效 → 你实际付 $0.3/百万。<br>B 站标 0.3x，缓存正常生效 → 90% 的 token 走缓存（官方缓存价约 1 折），综合下来只要 $0.1/百万。<br><br><b style="color:var(--green)">B 站标价贵三倍，实际更便宜。</b></div></div><div class="card"><div class="card-name">这三个数字要盯</div><div style="color:var(--text2);font-size:13.5px;line-height:1.8">· <b>倍率</b>：标价除以官方价的倍数<br>· <b>缓存命中率</b>：请求里有多少 token 走了缓存<br>· <b>输入输出比例</b>：输出通常比输入贵 3~5 倍<br><br>只盯第一个数字，很容易被「0.05x 秒杀」这种标题骗到。</div></div><div class="card"><div class="card-name">怎么验证真实扣费</div><div style="color:var(--text2);font-size:13.5px;line-height:1.8">最靠谱的办法：新建一个专用临时 key，跑几轮固定长度的请求，然后到站点后台按这个 key 查扣费金额，自己用 usage 里的 token 数反推单价。<br><br>这样算出来的才是你真正付的钱。</div></div></div></div></div><div class="section"><div class="wrap"><div class="card" style="max-width:820px;background:var(--card2);border-color:#4a9eff"><div class="card-name" style="margin-bottom:10px">价格低，是好事还是坏事？</div><div style="color:var(--text2);line-height:1.9;font-size:14px">正规渠道确实能做到远低于官方价：订阅切片、IDE 免费额度、企业批量采购、区域定价，这些都能解释「为什么便宜」。<br><br>真正该警惕的是<b>「价格低 + 说不清通道来源」</b>。如果页面只写「全网最低」「官方价一折」，问渠道就绕开话题的，大概率是换了便宜后端在跑。<br><br>所以比价的同时，一定要配合 <a href="https://www.veridrop.cn/check" target="_blank" rel="noopener" style="color:#4a9eff;font-weight:700">真假检测</a>——便宜又真才是真的好，便宜但掉包更亏。</div></div></div></div>
+<div class="foot"><div class="wrap">
+<div class="foot-row">
+<a href="https://www.veridrop.cn" target="_blank" rel="noopener">维渡 AI 官方站</a>
+<a href="https://www.veridrop.cn/check" target="_blank" rel="noopener">中转站真假检测</a>
+<a href="https://www.veridrop.cn/list" target="_blank" rel="noopener">完整中转站榜单</a>
+<a href="https://www.veridrop.cn/about" target="_blank" rel="noopener">评测方法</a>
+</div>
+<div>本站为第三方导航，所有站点信息来自公开数据，链接均跳转至维渡 AI 对应详情页。<br>
+价格与可用率随时变化，请以站点实际显示为准。付费前请自行验证，风险自负。</div>
+
+</div></div>
+<aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-price-compare/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body>
+</html>
