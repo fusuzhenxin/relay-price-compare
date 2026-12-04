@@ -1,0 +1,22 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="favEyeLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24 34) rotate(90) scale(8 8)">
+      <stop offset="0.18" stop-color="#91FFF2"/>
+      <stop offset="0.62" stop-color="#32D7FF"/>
+      <stop offset="1" stop-color="#0A5BFF"/>
+    </radialGradient>
+    <radialGradient id="favEyeRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 34) rotate(90) scale(8 8)">
+      <stop offset="0.18" stop-color="#B9FF8D"/>
+      <stop offset="0.62" stop-color="#3FE6C8"/>
+      <stop offset="1" stop-color="#1598FF"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="white"/>
+  <path d="M13 20L20 10L22 22C25 20 29 19 32 19C35 19 39 20 42 22L44 10L51 20C54 23 56 27 56 32C56 44 47 52 32 52C17 52 8 44 8 32C8 27 10 23 13 20Z" fill="#05070B"/>
+  <ellipse cx="24" cy="34" rx="8" ry="9" fill="url(#favEyeLeft)"/>
+  <ellipse cx="40" cy="34" rx="8" ry="9" fill="url(#favEyeRight)"/>
+  <ellipse cx="24" cy="34" rx="3" ry="4" fill="#081018"/>
+  <ellipse cx="40" cy="34" rx="3" ry="4" fill="#081018"/>
+  <circle cx="26" cy="32" r="1.4" fill="#F4FCFF"/>
+  <circle cx="42" cy="32" r="1.4" fill="#F4FCFF"/>
+</svg>

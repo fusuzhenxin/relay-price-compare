@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="core" x1="168" y1="128" x2="354" y2="382" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8BFFF0"/>
+      <stop offset="0.48" stop-color="#31C7FF"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="82" y1="74" x2="431" y2="432" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EEAD4"/>
+      <stop offset="0.5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(192)">
+      <stop stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="0.58" stop-color="#2563EB" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" fill="#000000"/>
+  <circle cx="256" cy="256" r="204" fill="url(#halo)"/>
+
+  <g stroke="url(#trace)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 63v72M256 377v72M63 256h72M377 256h72" stroke-width="10" opacity="0.28"/>
+    <path d="M117 117l51 51M344 344l51 51M395 117l-51 51M168 344l-51 51" stroke-width="8" opacity="0.22"/>
+
+    <path d="M256 83v42l-30 30M429 256h-42l-30-30M256 429v-42l30-30M83 256h42l30 30" stroke-width="7" opacity="0.9"/>
+    <path d="M128 128h42l28 28M384 128h-42l-28 28M384 384h-42l-28-28M128 384h42l28-28" stroke-width="6" opacity="0.52"/>
+  </g>
+
+  <g fill="#8BFFF0" filter="url(#glow)">
+    <circle cx="83" cy="256" r="11"/>
+    <circle cx="429" cy="256" r="11"/>
+    <circle cx="256" cy="83" r="11"/>
+    <circle cx="256" cy="429" r="11"/>
+  </g>
+  <g fill="#D9FFFB">
+    <circle cx="83" cy="256" r="5"/>
+    <circle cx="429" cy="256" r="5"/>
+    <circle cx="256" cy="83" r="5"/>
+    <circle cx="256" cy="429" r="5"/>
+  </g>
+
+  <g filter="url(#softGlow)" opacity="0.72">
+    <path d="m256 136 104 60v120l-104 60-104-60V196z" fill="#22D3EE"/>
+  </g>
+  <path d="m256 136 104 60v120l-104 60-104-60V196z" fill="#071B2E" stroke="url(#core)" stroke-width="10" stroke-linejoin="round"/>
+  <path d="m256 166 78 45v90l-78 45-78-45v-90z" fill="#0B2940" stroke="#5EEAD4" stroke-opacity="0.56" stroke-width="4" stroke-linejoin="round"/>
+
+  <g stroke="url(#core)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 190v132M190 256h132" stroke-width="8" opacity="0.45"/>
+    <path d="m256 188 43 25v50l-43 25-43-25v-50z" stroke-width="8"/>
+    <path d="M256 213v50M234 226l22 13 22-13M234 275l22-12 22 12" stroke-width="6"/>
+  </g>
+  <circle cx="256" cy="256" r="17" fill="#E6FFFC" filter="url(#glow)"/>
+  <circle cx="256" cy="256" r="7" fill="#FFFFFF"/>
+
+  <g fill="#FFB86B">
+    <circle cx="168" cy="168" r="5"/>
+    <circle cx="344" cy="168" r="5"/>
+    <circle cx="344" cy="344" r="5"/>
+    <circle cx="168" cy="344" r="5"/>
+  </g>
+</svg>

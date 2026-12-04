@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">KAK6</title>
+  <desc id="desc">K6 routing node mark</desc>
+  <rect width="64" height="64" rx="12" fill="#171a1f"/>
+  <path d="M18 14v36M20 32l17-17M20 32l17 17" fill="none" stroke="#f8fafb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M49 19c-8-2-14 4-14 14v5c0 7 4 11 10 11 6 0 10-4 10-10 0-6-4-10-10-10-4 0-8 2-10 6" fill="none" stroke="#19b6c8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="50" cy="18" r="4" fill="#f37735"/>
+</svg>

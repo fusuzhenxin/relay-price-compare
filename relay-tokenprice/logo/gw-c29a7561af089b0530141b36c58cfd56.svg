@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF9100;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF5500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(100, 80)">
+    <path d="M160,260 C110,260 70,220 70,170 C70,125 105,88 150,81 C165,42 202,15 245,15 C295,15 336,50 347,97 C356,94 365,92 375,92 C416,92 450,126 450,167 C450,208 416,242 375,242 L310,242 L310,212 L375,212 C400,212 420,192 420,167 C420,142 400,122 375,122 C363,122 353,127 345,135 L330,115 C320,78 286,50 245,50 C215,50 188,69 178,98 L170,120 L148,112 C119,112 98,134 98,170 C98,199 119,220 160,220 L200,220 L200,260 Z" fill="url(#orangeGrad)" />
+    
+    <rect x="220" y="120" width="30" height="30" rx="5" fill="url(#orangeGrad)" />
+    <rect x="265" y="120" width="30" height="30" rx="5" fill="url(#orangeGrad)" />
+    <rect x="242" y="165" width="30" height="30" rx="5" fill="url(#orangeGrad)" />
+    <rect x="287" y="165" width="30" height="30" rx="5" fill="url(#orangeGrad)" />
+    <rect x="197" y="165" width="30" height="30" rx="5" fill="url(#orangeGrad)" />
+
+    <text x="110" y="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#FF5500" letter-spacing="2">BYTE<tspan font-weight="400" fill="#FF9100">CLOUD</tspan></text>
+    
+    <text x="185" y="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FF7700" letter-spacing="6">CLOUD SERVICES</text>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">SudoBug S logo</title>
+  <desc id="desc">A luminous blue and violet S shaped data route on a graphite rounded square.</desc>
+  <defs>
+    <linearGradient id="background" x1="38" y1="30" x2="478" y2="494" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171c28"/>
+      <stop offset="0.55" stop-color="#0c101b"/>
+      <stop offset="1" stop-color="#080b13"/>
+    </linearGradient>
+    <linearGradient id="route" x1="126" y1="116" x2="390" y2="405" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16e5ef"/>
+      <stop offset="0.34" stop-color="#0789ff"/>
+      <stop offset="0.68" stop-color="#3153ff"/>
+      <stop offset="1" stop-color="#9b2cff"/>
+    </linearGradient>
+    <linearGradient id="highlight" x1="118" y1="110" x2="408" y2="404" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8ffbff"/>
+      <stop offset="0.45" stop-color="#3bb9ff"/>
+      <stop offset="1" stop-color="#d38cff"/>
+    </linearGradient>
+    <radialGradient id="nodeTop">
+      <stop stop-color="#d7ffff"/>
+      <stop offset="0.45" stop-color="#5ce9ff"/>
+      <stop offset="1" stop-color="#0d375e"/>
+    </radialGradient>
+    <radialGradient id="nodeBottom">
+      <stop stop-color="#f1d5ff"/>
+      <stop offset="0.48" stop-color="#bd6cff"/>
+      <stop offset="1" stop-color="#321269"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="11" result="blur"/>
+      <feColorMatrix in="blur" values="0 0 0 0 0.10 0 0 0 0 0.28 0 0 0 0 1 0 0 0 .55 0"/>
+    </filter>
+    <filter id="nodeGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" fill="#05070b"/>
+  <rect x="5" y="5" width="502" height="502" rx="105" fill="url(#background)" stroke="#292e3a" stroke-width="5"/>
+  <path d="M386 129H224c-71 0-112 39-112 96 0 58 43 92 108 92h74c45 0 70 22 70 58 0 39-31 61-80 61H133" fill="none" stroke="#244fff" stroke-opacity=".55" stroke-width="92" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="M386 129H224c-71 0-112 39-112 96 0 58 43 92 108 92h74c45 0 70 22 70 58 0 39-31 61-80 61H133" fill="none" stroke="url(#route)" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M386 111H224c-38 0-69 11-88 31" fill="none" stroke="url(#highlight)" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+  <path d="M329 418c21-8 35-23 39-42" fill="none" stroke="url(#highlight)" stroke-width="6" stroke-linecap="round" opacity=".72"/>
+
+  <circle cx="386" cy="129" r="38" fill="#091627" stroke="#12d7f1" stroke-width="7"/>
+  <circle cx="386" cy="129" r="16" fill="url(#nodeTop)" filter="url(#nodeGlow)"/>
+  <circle cx="133" cy="436" r="38" fill="#160d38" stroke="#8d39ff" stroke-width="7"/>
+  <circle cx="133" cy="436" r="16" fill="url(#nodeBottom)" filter="url(#nodeGlow)"/>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M54 163h62" stroke="#19dced" stroke-width="9"/>
+    <path d="M39 195h92" stroke="#21c9ff" stroke-width="8"/>
+    <path d="M62 226h54" stroke="#138fff" stroke-width="8"/>
+    <circle cx="44" cy="226" r="5" fill="#20d9ef" stroke="none"/>
+    <path d="M393 400h48" stroke="#7042ff" stroke-width="9"/>
+    <path d="M374 431h78" stroke="#8150ff" stroke-width="8"/>
+    <path d="M398 461h45" stroke="#9d57ff" stroke-width="8"/>
+    <circle cx="463" cy="400" r="5" fill="#7d46ff" stroke="none"/>
+    <circle cx="472" cy="431" r="5" fill="#9254ff" stroke="none"/>
+  </g>
+</svg>

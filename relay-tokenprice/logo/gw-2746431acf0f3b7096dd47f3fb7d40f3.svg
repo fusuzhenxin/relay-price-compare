@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="WitFlow logo">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M218 617A332 332 0 0 1 806 318" stroke="#0F172A" stroke-opacity="0.11" stroke-width="104"/>
+    <path d="M806 407A332 332 0 0 1 295 785" stroke="#0F172A" stroke-opacity="0.11" stroke-width="104"/>
+    <path d="M218 617A332 332 0 0 1 388 242" stroke="#7C3AED" stroke-width="82"/>
+    <path d="M388 242A332 332 0 0 1 806 318" stroke="#2563EB" stroke-width="82"/>
+    <path d="M806 407A332 332 0 0 1 674 706" stroke="#06B6D4" stroke-width="82"/>
+    <path d="M674 706A332 332 0 0 1 295 785" stroke="#2563EB" stroke-width="82"/>
+    <path d="M238 496L367 642L506 421L649 642L786 496" stroke="#0F172A" stroke-opacity="0.14" stroke-width="128"/>
+    <path d="M238 496L367 642" stroke="#6D5DFB" stroke-width="92"/>
+    <path d="M367 642L506 421" stroke="#2563EB" stroke-width="92"/>
+    <path d="M506 421L649 642" stroke="#0EA5E9" stroke-width="92"/>
+    <path d="M649 642L786 496" stroke="#06B6D4" stroke-width="92"/>
+  </g>
+  <g>
+    <circle cx="238" cy="496" r="58" fill="#7C3AED"/>
+    <circle cx="238" cy="496" r="34" fill="#A78BFA"/>
+    <circle cx="786" cy="496" r="58" fill="#06B6D4"/>
+    <circle cx="786" cy="496" r="34" fill="#67E8F9"/>
+    <path d="M512 702V588" stroke="#60A5FA" stroke-width="68" stroke-linecap="round"/>
+    <path d="M512 578L574 674H450L512 578Z" fill="#60A5FA"/>
+    <circle cx="512" cy="792" r="58" fill="#2563EB"/>
+    <circle cx="512" cy="792" r="34" fill="#60A5FA"/>
+  </g>
+</svg>

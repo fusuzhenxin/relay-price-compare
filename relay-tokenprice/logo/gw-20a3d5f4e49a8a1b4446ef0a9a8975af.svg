@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="TokenWorldAPI logo">
+  <defs>
+    <linearGradient id="tw-bg" x1="28" y1="24" x2="228" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="0.48" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="tw-ring" x1="51" y1="51" x2="205" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#dbeafe" stop-opacity="0.78"/>
+    </linearGradient>
+    <filter id="tw-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#312e81" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="#f8fafc"/>
+  <rect x="18" y="18" width="220" height="220" rx="50" fill="url(#tw-bg)" filter="url(#tw-shadow)"/>
+  <path d="M61 141c21 34 67 48 104 30 37-17 54-60 39-98" fill="none" stroke="url(#tw-ring)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M194 84l15-28 22 22-31 10z" fill="#ffffff" opacity="0.95"/>
+  <circle cx="66" cy="145" r="12" fill="#ffffff" opacity="0.95"/>
+  <path d="M65 81h126v29h-46v72h-34v-72H65z" fill="#ffffff"/>
+  <path d="M73 118h30l16 36 16-36h30l-31 64h-29z" fill="#e0f2fe" opacity="0.96"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <title>47 API</title>
+  <rect width="800" height="800" rx="160" fill="#151515"/>
+  <g transform="translate(77 216)">
+    <g fill="#FFFFFF">
+      <path d="M221 0H314V306L267 368H218V91L102 232H208L162 297H0V267Z"/>
+      <path d="M386 0H583L535 80H600L412 368H306L497 80H328Z"/>
+    </g>
+    <path fill="#FFBD3D" d="M601 0H646L607 64H562Z"/>
+  </g>
+</svg>

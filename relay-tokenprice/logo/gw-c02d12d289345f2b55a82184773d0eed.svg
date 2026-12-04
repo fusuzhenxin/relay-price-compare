@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">FreedomZ AI</title>
+  <desc id="desc">FreedomZ AI 的 FZ 几何组合标志</desc>
+  <rect width="512" height="512" rx="96" fill="#14181f"/>
+  <path d="M112 104h196v72H200v58h88v70h-88v104h-88z" fill="#f7faf9"/>
+  <path d="M282 104h126v72L302 336h106v72H218v-72l106-160h-42z" fill="#43c7ad"/>
+</svg>

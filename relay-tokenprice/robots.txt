@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fusuzhenxin.github.io/relay-price-compare/relay-tokenprice/sitemap.xml

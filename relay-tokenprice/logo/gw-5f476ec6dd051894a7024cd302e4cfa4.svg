@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">TokenFlow</title>
+  <desc id="desc">TokenFlow API service mark.</desc>
+  <rect width="128" height="128" rx="24" fill="#1f2430"/>
+  <path d="M28 78c18 20 48 21 72 1" fill="none" stroke="#f5f8fb" stroke-width="10" stroke-linecap="round"/>
+  <path d="M31 51c13-16 32-21 50-14 8 3 14 8 18 15" fill="none" stroke="#0f9f8f" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="43" cy="45" r="7" fill="#f59e0b"/>
+  <circle cx="90" cy="82" r="7" fill="#2563eb"/>
+</svg>

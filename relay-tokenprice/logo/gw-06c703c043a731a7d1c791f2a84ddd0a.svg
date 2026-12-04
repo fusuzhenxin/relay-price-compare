@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Faro API">
+  <rect width="64" height="64" rx="12" fill="#0B0D0E"/>
+  <rect x="11" y="9" width="11" height="46" rx="1" fill="#FFFFFF"/>
+  <rect x="25" y="9" width="28" height="11" rx="1" fill="#FFFFFF"/>
+  <rect x="28" y="28" width="20" height="11" rx="1" fill="#FFFFFF"/>
+</svg>

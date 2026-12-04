@@ -1,0 +1,20 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>NexusAI Hub</title>
+  <defs>
+    <linearGradient id="nexus-bg" x1="18" y1="14" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10B981"/>
+      <stop offset="0.45" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="nexus-stroke" x1="34" y1="28" x2="96" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D7FFF0"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="108" height="108" rx="30" fill="#07110F"/>
+  <rect x="14" y="14" width="100" height="100" rx="26" fill="url(#nexus-bg)" fill-opacity="0.92"/>
+  <path d="M36 84V44L64 84L92 44V84" stroke="url(#nexus-stroke)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 24L68.9 39.1L84.8 39.2L71.9 48.6L76.7 63.8L64 54.5L51.3 63.8L56.1 48.6L43.2 39.2L59.1 39.1L64 24Z" fill="#FFF7D6"/>
+  <circle cx="36" cy="92" r="4" fill="#EFFFF8"/>
+  <circle cx="92" cy="92" r="4" fill="#EFFFF8"/>
+</svg>

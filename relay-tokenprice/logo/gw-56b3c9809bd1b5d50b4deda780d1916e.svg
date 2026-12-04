@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 164" role="img" aria-label="Vectorized crescent and sparkle logo">
+  <defs>
+    <mask id="cutouts" maskUnits="userSpaceOnUse">
+      <rect width="164" height="164" fill="#fff"/>
+      <circle cx="55" cy="56" r="50" fill="#000"/>
+      <path
+        fill="#000"
+        d="M126 64
+           C129 75 133 80 144 82
+           C133 85 129 90 126 101
+           C123 90 119 85 108 82
+           C119 80 123 75 126 64Z"
+      />
+    </mask>
+  </defs>
+  <circle cx="82" cy="82" r="76" fill="#a70a4d" mask="url(#cutouts)"/>
+</svg>

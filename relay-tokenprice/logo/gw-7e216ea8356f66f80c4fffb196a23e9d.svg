@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="-96 -96 704 704" preserveAspectRatio="xMidYMid meet">
+  <rect x="-96" y="-96" width="704" height="704" rx="96" fill="#fff"/>
+  <g transform="translate(-12 11)" fill="#000" fill-rule="evenodd" clip-rule="evenodd" shape-rendering="geometricPrecision">
+    <path d="M23,73.7l83.6-0.4l95.8,110.9l99.2-110.9l82.8,0.4L165,318.3l-1.2,0.4l-0.6-0.4l-0.2-83.2L43.2,98.1L23,74.6V73.7z M95.3,436.8l202.1-213.1l104.2-0.1l-0.1-84.4l0.5-1.7l65.1-63.3l1.7-1l2.1,0.4v296.7l-66.8,68.2l-2.9-0.2V283l-8.8-0.6l-113.5,0l-1.2,0.6l0.1,147.1l-0.6,7.5l-63.9,0.2l-0.6-1.8l-0.2-35l-35.3,36.2l-1.7,0.7l-74.8,0l-5-0.1L95.3,436.8z"/>
+  </g>
+</svg>

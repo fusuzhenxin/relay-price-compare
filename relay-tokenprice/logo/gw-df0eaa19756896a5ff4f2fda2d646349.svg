@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Minimal rounded W logo</title>
+  <desc id="desc">A simple, symmetrical, rounded letter W mark.</desc>
+  <rect width="200" height="200" rx="44" fill="#ffffff"/>
+  <path
+    d="M42 54 L68 146 L100 82 L132 146 L158 54"
+    fill="none"
+    stroke="#111111"
+    stroke-width="24"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+</svg>

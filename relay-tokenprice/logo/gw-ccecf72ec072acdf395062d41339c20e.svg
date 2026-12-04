@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="gD3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a56db"/>
+      <stop offset="1" stop-color="#4fc3f7"/>
+    </linearGradient>
+  </defs>
+  <path d="M65 175C60 155 72 128 95 120 100 92 125 72 150 78c25-8 50 7 53 37 19 5 22 35 7 55-5 18-25 25-45 20H85c-13 2-22-5-20-15z" fill="#ffffff" stroke="url(#gD3)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 170c-2-15 8-32 25-37 5-20 25-33 43-28 17-5 32 7 34 25 13 5 14 25 6 38-4 10-16 14-28 12H95c-11 0-15-5-15-10z" fill="none" stroke="#90caf9" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+  <g fill="#fff" stroke="#1a56db" stroke-width="2.5">
+    <circle cx="105" cy="148" r="9"/>
+    <circle cx="155" cy="128" r="9"/>
+    <circle cx="175" cy="165" r="9"/>
+  </g>
+  <g fill="#1a56db">
+    <circle cx="105" cy="148" r="3.8"/>
+    <circle cx="155" cy="128" r="3.8"/>
+    <circle cx="175" cy="165" r="3.8"/>
+  </g>
+  <g stroke="#1a56db" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 4" fill="none" opacity=".75">
+    <path d="M114 148Q135 130 146 128"/>
+    <path d="M158 137Q170 150 174 156"/>
+    <path d="M166 168Q135 172 114 155"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <style>:root{color:#18181b}@media(prefers-color-scheme:dark){:root{color:#fafaf9}}</style>
+  <path d="M7 32V18C7 10.8 12.8 5 20 5S33 10.8 33 18V23" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14 32V19A6 6 0 0 1 26 19V25" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21 32H33" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

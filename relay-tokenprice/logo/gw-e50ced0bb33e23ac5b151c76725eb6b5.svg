@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="橱汐中转">
+  <style>
+    .mark{shape-rendering:crispEdges;transform-origin:32px 32px;transition:transform .18s ease}svg:hover .mark{transform:scale(1.06)}svg:active .mark{transform:scale(.94)}
+  </style>
+  <g class="mark">
+    <path fill="#10251a" d="M16 12h32v8H24v24h24v8H16z"/>
+    <path fill="#46b92f" d="M24 20h24v8H32v8h16v8H24z"><animate attributeName="fill" values="#46b92f;#8bea63;#46b92f" dur="2.4s" repeatCount="indefinite"/></path>
+    <g fill="#62ce43">
+      <rect x="-8" y="13" width="7" height="7" rx="1"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.18;.72;1" dur="2.4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;20 0" dur="2.4s" repeatCount="indefinite"/></rect>
+      <rect x="-8" y="24" width="7" height="7" rx="1"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.18;.72;1" dur="2.4s" begin="-.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;20 0" dur="2.4s" begin="-.6s" repeatCount="indefinite"/></rect>
+      <rect x="-8" y="35" width="7" height="7" rx="1"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.18;.72;1" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;20 0" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/></rect>
+      <rect x="-8" y="46" width="7" height="7" rx="1"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.18;.72;1" dur="2.4s" begin="-1.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;20 0" dur="2.4s" begin="-1.8s" repeatCount="indefinite"/></rect>
+    </g>
+  </g>
+</svg>

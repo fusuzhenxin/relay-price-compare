@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-labelledby="title desc">
+  <title id="title">Gradient Z and arrow mark</title>
+  <desc id="desc">A stylized Z transitioning into a right-facing arrow.</desc>
+  <defs>
+    <linearGradient id="mark-gradient" x1="83" y1="88" x2="435" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#08C8E3"/>
+      <stop offset="0.46" stop-color="#16BFD8"/>
+      <stop offset="0.72" stop-color="#2CCF91"/>
+      <stop offset="1" stop-color="#36C77E"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#mark-gradient)" d="M43 178c0-33 27-60 61-60h100c23 0 43 13 53 33 9 19 6 41-8 57L108 362c-6 7-4 15 3 15h79c36 0 58-19 65-56l17-93c8-65 54-110 121-110h21l-4-29c-1-7 7-11 12-7l86 61c5 3 5 8 0 11l-87 59c-6 4-13-1-11-8l8-27h-29c-33 0-56 26-61 71h124v1c0 33-21 59-55 59h-81l-7 35c-11 58-48 92-108 92H66c-24 0-41-12-45-32-3-15 2-29 12-40l142-158c7-8 5-18-7-18H43z"/>
+</svg>

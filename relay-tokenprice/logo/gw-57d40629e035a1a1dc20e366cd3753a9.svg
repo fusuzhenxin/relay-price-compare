@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ZZSwitch original tech favicon">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="72%">
+      <stop offset="0" stop-color="#1E3A8A"/>
+      <stop offset="0.52" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#020617"/>
+    </radialGradient>
+    <linearGradient id="line" x1="108" y1="112" x2="404" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.52" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#38BDF8" flood-opacity="0.72"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="18" flood-color="#7C3AED" flood-opacity="0.36"/>
+    </filter>
+  </defs>
+  <rect x="28" y="28" width="456" height="456" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="162" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="12 18" opacity="0.75"/>
+  <circle cx="256" cy="256" r="104" fill="none" stroke="#1E40AF" stroke-width="8" opacity="0.44"/>
+  <path d="M128 148H374L138 364H384" fill="none" stroke="url(#line)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon)"/>
+  <path d="M336 126L394 148L336 170" fill="none" stroke="#A5F3FC" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176 342L118 364L176 386" fill="none" stroke="#C4B5FD" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="148" r="16" fill="#67E8F9"/>
+  <circle cx="384" cy="364" r="22" fill="#A78BFA"/>
+  <circle cx="256" cy="256" r="30" fill="#020617" stroke="#38BDF8" stroke-width="10"/>
+</svg>

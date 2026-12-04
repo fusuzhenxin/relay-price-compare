@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">BaituMax rabbit carrot logo</title>
+  <desc id="desc">A cute white rabbit holding a carrot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="72" y1="56" x2="440" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DFF8FF"/>
+      <stop offset=".55" stop-color="#F7FBFF"/>
+      <stop offset="1" stop-color="#FFF1FA"/>
+    </linearGradient>
+    <linearGradient id="carrot" x1="262" y1="280" x2="382" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB347"/>
+      <stop offset="1" stop-color="#FF6B2C"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#28445F" flood-opacity=".18"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="118" fill="url(#bg)"/>
+  <circle cx="258" cy="270" r="176" fill="#FFFFFF" opacity=".55"/>
+
+  <g filter="url(#shadow)">
+    <!-- ears -->
+    <path d="M178 178C130 92 151 43 187 38c39-5 72 56 73 139z" fill="#FFFFFF"/>
+    <path d="M205 164c-31-62-20-92-4-95 20-4 45 39 48 96z" fill="#FFC8DA"/>
+    <path d="M291 177c2-83 36-143 75-137 36 6 55 56 4 140z" fill="#FFFFFF"/>
+    <path d="M303 165c5-57 31-99 51-94 16 4 26 34-7 96z" fill="#FFC8DA"/>
+
+    <!-- head and body -->
+    <ellipse cx="256" cy="230" rx="112" ry="100" fill="#FFFFFF"/>
+    <ellipse cx="256" cy="337" rx="131" ry="105" fill="#FFFFFF"/>
+
+    <!-- face -->
+    <circle cx="217" cy="223" r="9" fill="#273142"/>
+    <circle cx="295" cy="223" r="9" fill="#273142"/>
+    <circle cx="220" cy="220" r="3" fill="#FFFFFF"/>
+    <circle cx="298" cy="220" r="3" fill="#FFFFFF"/>
+    <path d="M248 246c4-7 12-7 16 0 3 6-2 13-8 13s-11-7-8-13z" fill="#FF8FAE"/>
+    <path d="M256 258c-2 15-15 19-27 12" fill="none" stroke="#273142" stroke-width="5" stroke-linecap="round"/>
+    <path d="M256 258c2 15 15 19 27 12" fill="none" stroke="#273142" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="194" cy="249" r="13" fill="#FFE0E9"/>
+    <circle cx="318" cy="249" r="13" fill="#FFE0E9"/>
+
+    <!-- carrot leaves -->
+    <path d="M328 264c-8-41 9-67 37-78 9 34 0 63-37 78z" fill="#47C879"/>
+    <path d="M337 273c10-39 37-55 68-50-5 35-26 56-68 50z" fill="#31B867"/>
+    <path d="M313 272c-24-32-19-64 2-86 21 27 24 58-2 86z" fill="#66D98F"/>
+
+    <!-- carrot -->
+    <path d="M248 308c36-44 88-60 141-48-8 67-42 126-112 159-23-28-33-67-29-111z" fill="url(#carrot)"/>
+    <path d="M284 303c23 7 45 6 66-3" fill="none" stroke="#E45725" stroke-width="8" stroke-linecap="round" opacity=".58"/>
+    <path d="M272 342c18 7 35 8 52 3" fill="none" stroke="#E45725" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+    <path d="M283 383c13 4 26 4 39 0" fill="none" stroke="#E45725" stroke-width="7" stroke-linecap="round" opacity=".45"/>
+
+    <!-- arms holding carrot -->
+    <path d="M159 317c32-17 66-10 91 20" fill="none" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round"/>
+    <path d="M158 318c31-17 65-10 90 20" fill="none" stroke="#E5EEF8" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+    <path d="M350 310c-29-10-58-1-82 25" fill="none" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round"/>
+    <path d="M350 311c-29-10-58-1-82 25" fill="none" stroke="#E5EEF8" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+
+    <!-- paws -->
+    <circle cx="230" cy="340" r="24" fill="#FFFFFF"/>
+    <circle cx="303" cy="333" r="24" fill="#FFFFFF"/>
+    <path d="M222 349c9 5 19 5 28-1" fill="none" stroke="#D7E4F2" stroke-width="5" stroke-linecap="round"/>
+    <path d="M295 342c9 5 19 4 27-2" fill="none" stroke="#D7E4F2" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

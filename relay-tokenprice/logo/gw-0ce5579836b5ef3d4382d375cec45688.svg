@@ -1,0 +1,16 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <title>CodeFox Pixel Pet</title>
+  <desc>New API pixel-art coding pet.</desc>
+  <style>
+    .pet { transform-origin: 68px 132px; animation: idle 2.8s steps(2, end) infinite; }
+    .tail { transform-origin: 104px 100px; animation: wag 1.4s steps(2, end) infinite; }
+    .eye { transform-box: fill-box; transform-origin: center; animation: blink 4.8s steps(1, end) infinite; }
+    @keyframes idle { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+    @keyframes wag { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes blink { 0%, 44%, 48%, 100% { transform: scaleY(1); } 46% { transform: scaleY(.2); } }
+    @media (prefers-reduced-motion: reduce) { .pet, .tail, .eye { animation: none; } }
+  </style>
+  <ellipse cx="68" cy="137" rx="42" ry="8" fill="#302B35" opacity=".18"/>
+  <g class="tail"><path d="M98 75H118V79H126V87H130V103H126V111H118V115H102V107H94V95H98V75Z" fill="#302B35"/><path d="M102 79H118V83H122V91H126V99H122V107H114V111H102V103H98V95H102V79Z" fill="#F36A4E"/><path d="M118 83H122V91H126V99H122V107H114V111H110V103H114V99H118V91H114V87H118V83Z" fill="#FFF0D7"/></g>
+  <g class="pet"><path d="M30 45V29H34V21H42V25H50V37H86V25H94V21H102V29H106V45H102V49H110V101H106V113H98V121H90V125H46V121H38V113H30V101H26V49H30V45Z" fill="#302B35"/><path d="M34 43V31H38V27H42V31H46V43H90V31H94V27H98V31H102V47H98V51H104V99H100V109H92V117H84V121H52V117H44V109H36V99H32V51H38V47H34V43Z" fill="#F36A4E"/><path d="M38 35V31H42V35H46V41H38V35ZM90 41V35H94V31H98V35H102V41H90Z" fill="#FFB09C"/><path d="M36 51H44V47H52V51H60V47H68V51H76V47H84V51H100V77H96V85H88V89H48V85H40V77H36V51Z" fill="#FFF0D7"/><path d="M36 51H44V47H52V51H60V47H68V51H60V55H52V59H44V63H36V51Z" fill="#FFD1B5"/><g class="eye"><rect x="48" y="63" width="8" height="11" fill="#302B35"/><rect x="49" y="63" width="3" height="3" fill="#FFF"/></g><g class="eye"><rect x="80" y="63" width="8" height="11" fill="#302B35"/><rect x="81" y="63" width="3" height="3" fill="#FFF"/></g><rect x="40" y="77" width="10" height="5" fill="#FF9BA1"/><rect x="86" y="77" width="10" height="5" fill="#FF9BA1"/><rect x="65" y="75" width="6" height="5" fill="#302B35"/><rect x="67" y="80" width="2" height="4" fill="#302B35"/><rect x="59" y="83" width="4" height="3" fill="#302B35"/><rect x="63" y="86" width="10" height="3" fill="#302B35"/><rect x="73" y="83" width="4" height="3" fill="#302B35"/><path d="M36 93H100V109H92V117H84V121H52V117H44V109H36V93Z" fill="#E85340"/><path d="M30 91H38V109H34V113H26V109H22V97H26V93H30V91Z" fill="#302B35"/><path d="M30 95H36V107H32V109H26V105H24V99H28V95H30Z" fill="#FFF0D7"/><path d="M98 91H106V93H110V97H114V109H110V113H102V109H98V91Z" fill="#302B35"/><path d="M100 95H106V99H110V105H108V109H102V107H100V95Z" fill="#FFF0D7"/><rect x="54" y="97" width="28" height="16" fill="#29C5B6"/><path d="M63 101H67V105H63V109H59V105H63V101ZM73 101H77V105H81V109H77V105H73V101Z" fill="#FFF0D7"/><path d="M38 113H54V121H50V125H34V121H30V117H38V113ZM82 113H98V117H106V121H102V125H86V121H82V113Z" fill="#302B35"/><rect x="38" y="117" width="12" height="4" fill="#6D5965"/><rect x="86" y="117" width="12" height="4" fill="#6D5965"/></g>
+</svg>
